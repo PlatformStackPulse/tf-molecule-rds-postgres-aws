@@ -26,7 +26,7 @@ Production-grade PostgreSQL RDS molecule for AWS — provisions a managed Postgr
 
 ```hcl
 module "postgres" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-rds-postgres-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-rds-postgres-aws.git?ref=v1.2.1"
 
   # tf-label context
   namespace = "eg"
